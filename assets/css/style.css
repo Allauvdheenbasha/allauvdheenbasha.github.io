@@ -415,14 +415,6 @@ a { color: inherit; }
   flex-wrap: wrap;
   margin-bottom: 22px;
 }
-.contact-social a {
-  text-decoration: none;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  border-bottom: 1px dotted var(--text-muted);
-}
-.contact-social a:hover { color: var(--accent); border-color: var(--accent); }
-
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);
